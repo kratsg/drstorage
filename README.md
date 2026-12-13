@@ -1,9 +1,9 @@
 # drstorage
 
 [![GitHub Project](https://img.shields.io/badge/GitHub--blue?style=social&logo=GitHub)](https://github.com/kratsg/drstorage)
-[![GitHub Actions Status: CI](https://github.com/kratsg/drstorage/workflows/CI/badge.svg?branch=master)](https://github.com/kratsg/drstorage/actions?query=workflow%3ACI+branch%3Amaster)
-[![Code Coverage](https://codecov.io/gh/kratsg/drstorage/graph/badge.svg?branch=master)](https://codecov.io/gh/kratsg/drstorage?branch=master)
-[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/kratsg/drstorage/master.svg)](https://results.pre-commit.ci/latest/github/kratsg/drstorage/master)
+[![GitHub Actions Status: CI](https://github.com/kratsg/drstorage/workflows/CI/badge.svg?branch=main)](https://github.com/kratsg/drstorage/actions?query=workflow%3ACI+branch%3Amain)
+[![Code Coverage](https://codecov.io/gh/kratsg/drstorage/graph/badge.svg?branch=main)](https://codecov.io/gh/kratsg/drstorage?branch=main)
+[![pre-commit.ci status](https://results.pre-commit.ci/badge/github/kratsg/drstorage/main.svg)](https://results.pre-commit.ci/latest/github/kratsg/drstorage/main)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 
 ## Using
