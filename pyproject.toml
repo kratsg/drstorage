@@ -21,12 +21,14 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Physics",
     "Topic :: System :: Hardware",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.8",
     "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
     "Topic :: Utilities",
 ]
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 dependencies = [
     "click>=7.0",
     "construct>=2.10",
@@ -45,20 +47,20 @@ Tracker = "https://github.com/kratsg/drstorage/issues"
 [project.optional-dependencies]
 lint = ["black", "flake8"]
 test = [
-    "pytest-console-scripts~=0.2",
-    "pytest-cov~=2.8",
+    "pytest-console-scripts>=1.4",
+    "pytest-cov>=5",
     "pytest-mock~=3.0",
-    "pytest~=6.0",
+    "pytest>=8",
 ]
 develop = [
     "black",
     "bump2version",
     "flake8",
     "pre-commit",
-    "pytest-console-scripts~=0.2",
-    "pytest-cov~=2.8",
+    "pytest-console-scripts>=1.4",
+    "pytest-cov>=5",
     "pytest-mock~=3.0",
-    "pytest~=6.0",
+    "pytest>=8",
     "twine",
 ]
 complete = [
@@ -66,10 +68,10 @@ complete = [
     "bump2version",
     "flake8",
     "pre-commit",
-    "pytest-console-scripts~=0.2",
-    "pytest-cov~=2.8",
+    "pytest-console-scripts>=1.4",
+    "pytest-cov>=5",
     "pytest-mock~=3.0",
-    "pytest~=6.0",
+    "pytest>=8",
     "twine",
 ]
 

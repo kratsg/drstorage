@@ -34,7 +34,7 @@ def data(tmp_path, request):
 def test_version(script_runner):
     command = "drstorage --version"
     start = time.time()
-    ret = script_runner.run(*shlex.split(command))
+    ret = script_runner.run(shlex.split(command))
     end = time.time()
     elapsed = end - start
     assert ret.success
@@ -58,7 +58,7 @@ def test_delayed_pipe_parse(data):
 def test_parse(script_runner, data):
     fpath, model, stdout = data
     command = f"drstorage parse --model {model} {fpath}"
-    ret = script_runner.run(*shlex.split(command))
+    ret = script_runner.run(shlex.split(command))
     assert ret.success
     assert len(ret.stdout) > 100
     assert stdout in ret.stdout
@@ -68,7 +68,7 @@ def test_parse(script_runner, data):
 def test_parse_generic(script_runner, data):
     fpath, _, stdout = data
     command = f"drstorage parse --model generic {fpath}"
-    ret = script_runner.run(*shlex.split(command))
+    ret = script_runner.run(shlex.split(command))
     assert ret.success
     assert len(ret.stdout) > 100
     assert stdout in ret.stdout
